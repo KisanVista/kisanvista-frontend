@@ -1,0 +1,16 @@
+/*
+  MainDashboard.css
+  Styles for the MainDashboard component, moved from inline styles in MainDashboard.js.
+*/
+
+.main-dashboard-bg {
+  background: #f7faf7;
+  min-height: 100vh;
+  padding: 32px 0;
+}
+
+.main-dashboard-title {
+  color: #257341;
+  font-size: 2em;
+  margin-bottom: 24px;
+}
